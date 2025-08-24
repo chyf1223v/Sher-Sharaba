@@ -1,0 +1,10 @@
+.roles-container {
+      max-width: 1000px;
+      margin: auto;
+    }
+    
+    .permissions-grid label {
+      display: flex;
+      align-items: center;
+    }
+    
